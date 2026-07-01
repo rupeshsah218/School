@@ -1,0 +1,6 @@
+- [ ] Identify why contact page reCAPTCHA widget not loading (client-side vs server-side)
+- [ ] Update contact.ejs so reCAPTCHA script loads earlier and reliably
+- [ ] Update contact form submit to include token validation behavior
+- [ ] Add a temporary console log (optional) to confirm reCAPTCHA token exists on POST
+- [ ] Restart server and verify widget renders on /contact
+- [ ] Verify POST /contact receives `g-recaptcha-response` and server-side verification passes
