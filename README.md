@@ -1,1 +1,1 @@
-# School
+# AI-Solution
